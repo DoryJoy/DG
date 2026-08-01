@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+    <!--external style sheet-->	
+	<!--Author: Dory Gillikin-->
+
+<html lang="en">
+<head>
+<title>American Red Cross of Hawaii</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!--favicon-->
+<link rel="icon" type="image/png" href="favicon.ico">	
+	<link href="styleSheet.css" rel="styleSheet">
+</head>
+
+	<!--embedded style-->		 		
+<style>
+<!--fieldset & form with float-->
+fieldset { 
+    border: 2px ridge #FFFFFF;	
+    padding: 8px;	
+}
+.newColors {
+            box-shadow: 0 1px 3px #483D8B, 0 1px 2px #483D8B;
+			border: 2px solid #FFFFFF;
+			border-radius: 20px;		
+			opacity: 1;   
+			padding: 15px;
+            }
+
+body {
+	 font-family: Arial, Helvetica, sans-serif;
+	  background-image: linear-gradient(to top,#0041C2, #0041C2);
+	 background-repeat: repeat;
+	 background-size: cover;
+	 opacity: 1;	 
+}
+.menu li {	padding: 8px;
+	margin-bottom: 7px;
+	background-image: linear-gradient(to right, #A70D2A, #C83F49);	
+	box-shadow: 0 1px 3px #483D8B, 0 1px 2px #483D8B;
+	border: 2px solid #FFFFFF;
+	border-radius: 10px;		
+}
+.menu li:hover {
+  background-image: linear-gradient(to right, #C83F49, #A70D2A);
+}
+</style>
+
+<div id="header">
+  <h1>Sleeves Up, Hearts Open, All In</h1>
+</div>
+
+<div class="row" style="background-color: #0041C2">
+  <div class="col-3 col-s-3 menu" style="color: #2B60DE;">
+    <ul>
+      <li><a href="index.html" style="color: #FFFFFF;">Home</a></li>         
+    </ul>
+
+<br></br>
+<img src="chloe.jpg" alt="Rainbow lorakeets" 
+		style="height: 250px; width: 90%; 
+		border: 1px solid #6698FF; border-radius: 15px; margin-top: 10px; box-shadow: 0 2px 5px #123456, 0 2px 3px #123456;"/>
+<br>
+
+<img src="chloe.jpg" alt="Rainbow lorakeets" 
+		style="height: 250px; width: 90%; 
+		border: 1px solid #6698FF; border-radius: 15px; margin-top: 10px; box-shadow: 0 2px 5px #123456, 0 2px 3px #123456;"/>
+<br>
+
+</div>
+
+  <div class="col-6 col-s-9">
+  <p style="color: #FFFFFF; font-size: 20px;">The Red Cross's fundamental principles include: 
+humanity, impartiality, neutrality, independence, voluntary service, unity, and universality.</p>  
+
+<div id="slideshow">
+		<img src="RC1.jpg" alt="Rainbow lorakeets"
+		style="height: 390px; width: 80%; 
+		border: 1px solid #6698FF; border-radius: 15px; margin-top: 10px; box-shadow: 0 2px 5px #123456, 0 2px 3px #123456;"/>
+		<img src="RC2.jpg" alt="Rainbow lorakeets" 
+		style="height: 390px; width: 80%; 
+		border: 1px solid #6698FF; border-radius: 15px; margin-top: 10px; box-shadow: 0 2px 5px #123456, 0 2px 3px #123456;"/>
+		<img src="RC3.jpg" alt="Rainbow lorakeets" 
+		style="height: 390px; width: 80%; 
+		border: 1px solid #6698FF; border-radius: 15px; margin-top: 10px; box-
+		</div>
+
+<img src="birdBackUp.jpg" alt="Rainbow lorakeets" 
+		style="height: 20px; width: 85%; 
+		border: 1px solid #6698FF; border-radius: 15px; margin-top: 10px; box-shadow: 0 2px 5px #123456, 0 2px 3px #123456;"/>
+
+		 </div>
+
+  <div class="col-10 col-s-20">
+<style>
+
+.aside {
+	background-image: linear-gradient(to top, #E77471, #A70D2A); width: 100%; border: 2px solid #FFFFFF; 
+}
+
+.aside h2 {
+    color: #FFFFFF;
+    font-size: 20px; 
+  }
+
+.aside ul {
+  	font-family: Arial, Helvetica, sans-serif;       
+	color: #FFFFFF; 
+    	text-shadow: 2px 2px 1px #2E1A47;
+	list-style-type: disc; /* Default bullet points */
+    	padding-left: 20px; /* Adds space to the left for bullet points */
+}
+	.aside li {
+	color: #FFFFFF; 
+    	text-shadow: 2px 2px 1px #2E1A47;
+    	font-size: 19px; /* Adjust font size if needed */
+    	line-height: 1.6; /* Space between each item */
+}
+    text-shadow: 3px 3px 5px #2E1A47;
+</style>
+
+<div class="aside"style="position: relative; left: 420px; top: -450px;">
+
+      <h2>Fun Facts About Birds</h2>
+
+      <ul>
+        <li>Birds are the direct descendants of dinosaurs.</li>
+	<li>Some species of birds live upwards of 60 years.</li>
+	<li>Parrots are known for their dancing antics.</li>
+      </ul>
+      
+<p>
+  <a 
+    style="font-size: 20px; color: #FFFFFF; text-decoration: none;" 
+    href="https://www.redcross.org/local/hawaii/about-us.html"
+    onmouseover="this.style.color='#E77471';" 
+    onmouseout="this.style.color='#FFFFFF';">
+    Read more on Wikipedia
+  </a>
+</p>
+
+    <img src="smilesOG.jpg" height="85%" width="85%" alt="Bird Art"> 
+</div>  
+    </div>
+
+
+<!--Find and  manipulate the DOM node.-->
+ 
+<script> 
+var slideShow = function(container) {
+    this.images = [];
+    this.curImage = 0;
+    for (i = 0; i < container.childElementCount; i++) {
+        this.images.push(container.children[i]);
+        this.images[i].style.display = "none";
+    }
+    
+    // Handle going to to the next slide
+    var nextSlide = function() {
+        for (var i = 0; i < this.images.length; i++) {
+            this.images[i].style.display = "none";
+        }
+        this.images[this.curImage].style.display = "block";
+        this.curImage++;
+        if (this.curImage >= this.images.length) {
+            this.curImage = 0;
+        }
+        window.setTimeout(nextSlide.bind(this), 2000);
+    };   
+    nextSlide.call(this);
+	};
+	slideShow(document.getElementById("slideshow"));
+	
+	//changing styles and using inner html
+var nameEls = document.querySelectorAll("p .animal");
+            for (var i = 0; i < nameEls.length; i++) 
+				{
+                nameEls[i].innerHTML = "<strong>bird</strong>";
+                nameEls[i].className += "aside";
+				}
+	//changing hyperlink
+var linkEls = document.querySelectorAll("a[href*=\"Bird\"]");
+            for (var i = 0; i < linkEls.length; i++) {
+                linkEls[i].href = "https://en.wikipedia.org/wiki/Bird";
+            }					
+    </script>
+</div>
+  
+    </div>
+	  
+<script>
+var slideShow = function(container) {
+    this.images = [];
+    this.curImage = 0;
+    for (i = 0; i < container.childElementCount; i++) {
+        this.images.push(container.children[i]);
+        this.images[i].style.display = "none";
+    }
+    
+    // Handle going to to the next slide
+    var nextSlide = function() {
+        for (var i = 0; i < this.images.length; i++) {
+            this.images[i].style.display = "none";
+        }
+        this.images[this.curImage].style.display = "block";
+        this.curImage++;
+        if (this.curImage >= this.images.length) {
+            this.curImage = 0;        }
+        window.setTimeout(nextSlide.bind(this), 2000);
+    };   
+
+    nextSlide.call(this);
+	};
+	slideShow(document.getElementById("slideshow"));
+
+	
+	//Modify styles and attributes through javascript using the DOM 
+    //Set innerHTML and textContent through javascript using the DOM 
+	var headingEl = document.querySelector("#header");
+            headingEl.className = "newColors";		
+			headingEl.style.textAlign = "center";
+			headingEl.style.color = "#FFFFFF";
+			headingEl.style.backgroundImage = "linear-gradient(to top, #E77471, #A70D2A)";		
+
+			headingEl.innerHTML = "<strong><big style='font-size: 23px; text-shadow: 3px 3px 4px rgba(0, 0, 0, 0.5);'>Sleeves Up, Hearts Open, All In</big></strong><br></br>~ The American red Cross";				
+    </script>
+
+	
+<div class="footer">
+
+<style>
+.footer a:hover {
+    color: #E77471;  /* Change the color when hovering */
+}
+.footer {
+ background-image: linear-gradient(to top, #A70D2A, #E77471); color: #FFFFFF; border: 2px solid #FFFFFF;
+}
+</style>
+
+    <a href="mailto:1doryjoy@gmail.com">1doryjoy@gmail.com</a>
+</footer></div>
+   
+	  </body>    
+		</html>
+

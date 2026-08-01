@@ -1,0 +1,467 @@
+<DOCTYPE html>
+<!--Author: Dory Gillikin-->
+
+<meta charset="utf-8" />
+<html lang="en">
+<title>Creative Projects</title>
+<html>
+	<head>
+		
+		<link rel="stylesheet" href="project2b.min.css"/>
+		<link rel="stylesheet" href="jquery.mobile.icons.min.css"/>
+		<link rel="stylesheet" href="jquery.min.css"/>
+		<link rel="stylesheet" href="http://code.jquery.com/mobile/1.4.5/jquery.mobile.structure-1.4.5.min.css"/>
+
+
+		<script src="http://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+		<script src="5.min.js"></script>
+		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0"/>
+		
+		<!--favicon-->
+		<link rel="icon" type="image/png" href="favicon.ico">
+	
+ 		<!--external style sheet-->	
+	<link rel="styleSheet" href="styleSheet.css"/>
+</head>
+
+<style>
+body {
+	 font-family: Arial, Helvetica, sans-serif;
+	  background-image: linear-gradient(to top, #2B60DE, #5539CC);
+	 background-repeat: repeat;
+	 background-size: cover;
+	 opacity: 1;	 
+}
+.menu li {	
+	padding: 8px; 
+	margin-bottom: 7px;
+	
+	background-image: linear-gradient(to left, #EEE8AA, #008080);	
+	box-shadow: 0 1px 3px #483D8B, 0 1px 2px #483D8B;
+	border: 2px solid #5F9EA0;
+	border-radius: 10px;		
+}
+.menu li:hover {
+  background-image: linear-gradient(to right, #EEE8AA, #008080);
+}
+</style>
+
+		<!--Beginning of first page-->
+		
+			<body>
+			<div data-role="page" id="index" data-theme="d">
+
+		<!--fixed header with nav-->		
+		<header data-role="header" data-position="fixed">
+
+<h2 style="border: 2px solid #5F9EA0; border-radius: 15px; font-size: 1.2em;		
+		   padding: .2em; box-shadow: 2px 2px 2px #033E3E; margin-right: 5%; margin-left: 1%;      		
+		   text-align: center; color: #EDE275; text-shadow: 2px 1px .5px #151B54; background-image: linear-gradient(to left, #EEE8AA, #008080)";>
+		   Our Farm Family</h2> 
+
+<div class="row">
+  <div class="col-3 col-s-3 menu">
+
+    <ul>
+      <li><a href="index.html" style="color: #EDE275;">Home</a></li>     
+      <li><a href="index.html" style="color: #EDE275;">Picture Gallery</a></li>
+      <li><a href="index.html" style="color: #EDE275;">Word Gallery</a></li>
+      <li><a href="index.html" style="color: #EDE275;">Team Engagement</a></li>
+      <li><a href="index.html" style="color: #EDE275;">Game 1</a></li>
+      <li><a href="index.html" style="color: #EDE275;">Game 2</a></li>
+      <li><a href="index.html" style="color: #EDE275;">Game 3</a></li>
+    </ul>
+
+
+<p style="border: 2px solid #5F9EA0; border-radius: 15px; font-size: 1.2em;		
+		   padding: .8em; box-shadow: 2px 2px 2px #4682B4; margin-right: 1%; margin-left: 1%;      		
+		   text-align: center; color: #EDE275; text-shadow: 2px 1px .5px #151B54; linear-gradient(to left, #EEE8AA, #008080); background-image: linear-gradient(to left, #EEE8AA, #008080)";>
+		   Our Farm Family rfjd;oguh fcmvn;fogu cbjnf;ogbunrt xflckvnlriugh dfjnlgjtriu dfvnfkgj dfvnjln dfjnj dfkjvnlrijv fngk fnblfjib fjnligt fjnrtlgjntr drjngrijb dfjnv kdfjn gtrnjrtj dflknknlj dfjknrtnlt dfkjnrtlg<br>fgkjntgli dfjngflk fngjk gtkjnrtijntg fgkjntri fnn rtkjnrtnktrgj rlkgmr trgn trgkrtp gfjnrtpj trk trgkmrko trgn trgkrtp gfjnrtpj trk trgkmrko fjnrtpj trk trgkmrko</p> 
+
+<h2 style="border: 2px solid #5F9EA0; border-radius: 15px; font-size: 1.2em;		
+		   padding: .8em; box-shadow: 2px 2px 2px #4682B4; margin-right: 1%; margin-left: 1%;      		
+		   text-align: center; color: #EDE275; text-shadow: 2px 1px .5px #151B54; background-image: linear-gradient(to left, #EEE8AA, #008080)";>
+		   Our Farm Family<br></br><img src="blue.jpg" alt="Blue" 
+		style="height: 200px; width: 100%; 
+		border: 2px solid #BDB76B; border-radius: 15px;"/></h2> 
+
+</div>
+
+		<!--end of first page-->
+		<!--beginning of second page-->
+		
+  <div class="col-6 col-s-9">
+
+<div id="slideshow">
+        	<img src="blue.jpg" alt="Rainbow lorakeets" 
+		style="height: 310px; width: 375px; 
+		border: 2px solid #808080; border-radius: 15px; margin-top: 10px; margin-left: 8%;"/>
+
+		</div>	
+		  </div>
+
+<br></br><br></br><br></br>
+
+<script> 
+var slideShow = function(container) {
+    this.images = [];
+    this.curImage = 0;
+    for (i = 0; i < container.childElementCount; i++) {
+        this.images.push(container.children[i]);
+        this.images[i].style.display = "none";
+    }
+    
+    // Handle going to to the next slide
+    var nextSlide = function() {
+        for (var i = 0; i < this.images.length; i++) {
+            this.images[i].style.display = "none";
+        }
+        this.images[this.curImage].style.display = "block";
+        this.curImage++;
+        if (this.curImage >= this.images.length) {
+            this.curImage = 0;
+        }
+        window.setTimeout(nextSlide.bind(this), 2000);
+    };   
+    nextSlide.call(this);
+	};
+	slideShow(document.getElementById("slideshow"));
+</script>					
+					
+		
+<head>
+<style>
+		@media screen and (max-width: 400px) {
+		#simplegallery{
+		width: 100% !important;
+		height: 250px !important;
+	}
+}
+</style>
+</head>				
+
+		<!--slideshow-->
+
+<article data-role="content">
+<div id="slideshow2"
+	 style="margin-top: -7%;">
+        	<img src="mangoTree.jpg" alt="Parrots" 
+		style="height: 175px; width: 300px; 
+		border: 2px solid #BDB76B; border-radius: 15px;"/>
+		<img src="smilesOG.jpg" alt="Sun Conures"
+		style="height: 175px; width: 300px; 
+		border: 2px solid #BDB76B; border-radius: 15px;"/>
+		<img src="blue.jpg" alt="Cockateil" 
+		style="height: 175px; width: 300px; 
+		border: 2px solid #BDB76B; border-radius: 15px;"/>
+		<img src="bird6.jpg" alt="Green Cheek Conures" 
+		style="height: 175px; width: 300px; 
+		border: 2px solid #BDB76B; border-radius: 15px;"/>		
+		<img src="bird7.jpg" alt="Yellow Sided GCC" 
+		style="height: 175px; width: 300px; 
+		border: 2px solid #BDB76B; border-radius: 15px;"/>			
+</article>
+					
+<script> 
+var slideShow = function(container) {
+    this.images = [];
+    this.curImage = 0;
+    for (i = 0; i < container.childElementCount; i++) {
+        this.images.push(container.children[i]);
+        this.images[i].style.display = "none";
+    }
+    
+    // Handle going to to the next slide
+    var nextSlide = function() {
+        for (var i = 0; i < this.images.length; i++) {
+            this.images[i].style.display = "none";
+        }
+        this.images[this.curImage].style.display = "block";
+        this.curImage++;
+        if (this.curImage >= this.images.length) {
+            this.curImage = 0;
+        }
+        window.setTimeout(nextSlide.bind(this), 2000);
+    };   
+    nextSlide.call(this);
+	};
+	slideShow(document.getElementById("slideshow2"));
+</script>
+
+<br></br>
+
+<h2 style="border: 2px solid #5F9EA0; border-radius: 15px; font-size: 1.2em;		
+		   padding: .8em; box-shadow: 2px 2px 2px #4682B4; margin-right: 7%; margin-left: 73%;      		
+		   text-align: center; color: #EDE275; text-shadow: 2px 1px .5px #151B54; background-image: linear-gradient(to left, #EEE8AA, #008080)";>
+		   Our Farm Family</h2> 
+
+		
+		<!--end of second page-->
+		<!--beginning of third page-->
+
+
+<div class="col-3 col-s-12">
+
+<style>
+
+.aside {
+  background-color: #3B9C9C;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 1px;
+  text-align: center;
+text-shadow: 2px 1px .5px #151B54;
+  box-shadow: 0 1px 3px #483D8B, 0 1px 2px #483D8B; 
+  border: 2px solid #5F9EA0;
+  border-radius: 10px;		
+  opacity:1;
+  width: 700px;
+  margin-left: 10%;
+}
+
+.aside h2 {
+    color: #EDE275;
+    text-shadow: 2px 1px .5px #151B54;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 1px;
+  }
+
+.aside p {
+    color: #EDE275; 
+text-shadow: 2px 1px .5px #151B54;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+ .aside p a {
+    color: #6A5ACD; 
+    text-shadow: .5px .5px .01px #2E1A47;
+    text-decoration: none; /* Optional: removes underline from the link */
+  }
+
+  /* Optional: Change link color when hovered */
+  .aside p a:hover {
+    color: #A74AC7; 
+  }
+</style>
+       
+<br></br>
+
+		<!--end of third page-->
+		<!--beginning of Carousel page-->
+
+			<body onload="Carousel()">
+
+<div class="col-6 col-s-9">
+
+<script type="text/javascript">
+
+/***********************************************
+* Carousel Slideshow script- (c) Ger Versluis 2003
+* Permission granted to DynamicDrive.com to feature script
+* Please keep this notice intact
+* Visit http://www.dynamicdrive.com/ for full source code
+***********************************************/
+
+/********************************************************
+	Create a div with transparent place holder in your html	
+	<div id="Carousel" style="position:relative">
+		<img src="placeholder.gif" width="404" height="202">
+	</div>
+	placeholder width:
+		 4 sided: 1.42 * carousel image width + 3
+		 6 sided: 2 * carousel image width +4
+		 8 sided: 2.62 * carousel image width + 5
+		12 sided: 3.87 * carousel image width + 7
+	placeholder height: 
+		carousel image height+2
+
+	Insert onload in body tag
+		<body onload="Carousel()">	
+*********************************************************/
+
+// 7 variables to control behavior
+	var Car_Image_Width=300;
+	var Car_Image_Height=200;
+	var Car_Border=true;		// true or false
+	var Car_Border_Color="green";
+	var Car_Speed=2;
+	var Car_Direction=true;		// true or false
+	var Car_NoOfSides=8;		// must be 4, 6, 8 or 12
+
+/* array to specify images and optional links. 
+	For 4 sided carousel specify at least 2 images
+	For 6 sided carousel specify at least 3
+	For 8 sided carousel specify at least 4
+	For 12 sided carousel specify at least 6
+ If Link is not needed keep it ""
+*/
+	Car_Image_Sources=new Array(
+		"blue.jpg","#visit",
+		"mangoTree.jpg","#volunteer",		
+		"blue.jpg","#volunteer",				
+		"magnolia.jpg","#visit",		
+		"blue.jpg","#volunteer",		
+		"mangoTree.jpg","#volunteer",
+		"magnolia.jpg","#visit",
+		"blue.jpg","#volunteer",
+		"mangoTree.jpg","#volunteer",
+		"magnolia.jpg","#visit",
+		"blue.jpg","#volunteer",
+		"mangoTree.jpg","#volunteer",
+		"magnolia.jpg","#volunteer", 
+		"mangoTree.jpg","#visit",
+		"smilesOG.jpg","#volunteer"
+		// NOTE No comma after last line
+		);
+
+/***************** DO NOT EDIT BELOW **********************************/
+	CW_I=new Array(Car_NoOfSides/2+1);C_ClcW=new Array(Car_NoOfSides/2);
+	C_Coef=new Array(
+		3*Math.PI/2,0,3*Math.PI/2,11*Math.PI/6,Math.PI/6,3*Math.PI/2,7*Math.PI/4,	0,
+		Math.PI/4,3*Math.PI/2,5*Math.PI/3,11*Math.PI/6,0,Math.PI/6,Math.PI/3);
+	var C_CoefOf=Car_NoOfSides==4?0:Car_NoOfSides==6?2:Car_NoOfSides==8?5:9;
+	C_Pre_Img=new Array(Car_Image_Sources.length);
+	var C_Angle=Car_Direction?Math.PI/(Car_NoOfSides/2):0,C_CrImg=Car_NoOfSides,C_MaxW,C_TotalW,
+	C_Stppd=false,i,C_LeftOffset,C_HalfNo=Car_NoOfSides/2;
+
+	function Carousel(){
+		if(document.getElementById){
+			for(i=0;i<Car_Image_Sources.length;i+=2){
+				C_Pre_Img[i]=new Image();C_Pre_Img[i].src=Car_Image_Sources[i]}
+			C_MaxW=Car_Image_Width/Math.sin(Math.PI/Car_NoOfSides)+C_HalfNo+1;
+			Car_Div=document.getElementById("Carousel");
+			for(i=0;i<C_HalfNo;i++){
+				CW_I[i]=document.createElement("img");Car_Div.appendChild(CW_I[i]);	
+				CW_I[i].style.position="absolute";
+				CW_I[i].style.top=0+"px";
+				CW_I[i].style.height=Car_Image_Height+"px";
+				if(Car_Border){
+					CW_I[i].style.borderStyle="solid";
+					CW_I[i].style.borderWidth=1+"px";
+					CW_I[i].style.borderColor=Car_Border_Color}
+				CW_I[i].src=Car_Image_Sources[2*i];
+				CW_I[i].lnk=Car_Image_Sources[2*i+1];
+				CW_I[i].onclick=C_LdLnk;
+				CW_I[i].onmouseover=C_Stp;
+				CW_I[i].onmouseout=C_Rstrt}
+			CarImages()}}
+
+	function CarImages(){
+		if(!C_Stppd){
+			C_TotalW=0;
+			for(i=0;i<C_HalfNo;i++){
+				C_ClcW[i]=Math.round(Math.cos(Math.abs(C_Coef[C_CoefOf+i]+C_Angle))*Car_Image_Width);
+				C_TotalW+=C_ClcW[i]}
+			C_LeftOffset=(C_MaxW-C_TotalW)/2;
+			for(i=0;i<C_HalfNo;i++){
+				CW_I[i].style.left=C_LeftOffset+"px";
+				CW_I[i].style.width=C_ClcW[i]+"px";
+				C_LeftOffset+=C_ClcW[i]}
+			C_Angle+=Car_Speed/720*Math.PI*(Car_Direction?-1:1);
+			if((Car_Direction&&C_Angle<=0)||(!Car_Direction&&C_Angle>=Math.PI/C_HalfNo)){
+				if(C_CrImg==Car_Image_Sources.length)C_CrImg=0;
+				if(Car_Direction){
+					CW_I[C_HalfNo]=CW_I[0];
+					for(i=0;i<C_HalfNo;i++)CW_I[i]=CW_I[i+1];
+					CW_I[C_HalfNo-1].src=Car_Image_Sources[C_CrImg];
+					CW_I[C_HalfNo-1].lnk=Car_Image_Sources[C_CrImg+1]}
+				else{	for(i=C_HalfNo;i>0;i--)CW_I[i]=CW_I[i-1];
+					CW_I[0]=CW_I[C_HalfNo];
+					CW_I[0].src=Car_Image_Sources[C_CrImg];
+					CW_I[0].lnk=Car_Image_Sources[C_CrImg+1]}
+				C_Angle=Car_Direction?Math.PI/C_HalfNo:0;C_CrImg+=2}}
+		setTimeout("CarImages()",50)}
+
+	function C_LdLnk(){if(this.lnk)window.location.href=this.lnk}
+	function C_Stp(){this.style.cursor=this.lnk?"pointer":"default";C_Stppd=true;}
+	function C_Rstrt(){C_Stppd=false}
+</script>
+
+
+<div id="Carousel" style="position:relative">
+   <img src="placeholder.gif" width="608" height="250">
+<!--<img src="placeholder.gif" width="304" height="125">-->
+
+
+		<!--end of Carousel page-->	
+		<!--beginning of fifth page-->
+
+<div class="col-3 col-s-12">
+<div class="aside">
+
+       <p>The bird has been an inspiration and 
+      a companion to humankind since prehistory.</p>
+
+<img src="mangoTree.jpg" alt="Parrots" 
+		style="height: 175px; width: 300px; 
+		border: 2px solid #BDB76B; border-radius: 15px;"/>
+
+
+<h2 style="color: #DBF9DB;">Click for a Quote</h2>
+
+		<button id="clicker">Button</button> 
+	</div>
+<br></br><br></br><br></br><br></br>
+   </div>
+</div>
+
+    <script>
+var slideShow = function(container) {
+    this.images = [];
+    this.curImage = 0;
+    for (i = 0; i < container.childElementCount; i++) {
+        this.images.push(container.children[i]);
+        this.images[i].style.display = "none";
+    }
+    
+    // Handle going to to the next slide
+    var nextSlide = function() {
+        for (var i = 0; i < this.images.length; i++) {
+            this.images[i].style.display = "none";
+        }
+        this.images[this.curImage].style.display = "block";
+        this.curImage++;
+        if (this.curImage >= this.images.length) {
+            this.curImage = 0;
+        }
+        window.setTimeout(nextSlide.bind(this), 2000);
+    };   
+    nextSlide.call(this);
+	};
+	slideShow(document.getElementById("slideshow"));
+
+
+ // 1. Find and store the element we want to listen to events on.
+    var clickerButton = document.getElementById("clicker");
+
+	clickerButton.style.color = "#00827F"; 
+	clickerButton.style.backgroundColor = "#CCFFFF";
+
+  // 2. Define the function that will respond to the event.
+    var onButtonClick = function() {
+        clickerButton.innerHTML = "A bird does not fear the branch breaking, because its trust is not in the branch, but in its own wings.<br>~ Charlie Wardle";
+
+	this.style.fontStyle = "italic";
+	this.style.color = "#1B8A6B";
+	this.style.padding = "10px 20px"; 
+	this.style.fontSize = "15px";
+	this.style.textShadow = ".2px .2px .3px #842DCE";
+
+    };
+    // 3. Add the event listener for the element and function
+    clickerButton.addEventListener("click", onButtonClick);    	
+    </script> 
+
+<div>
+	</div>
+
+<br>
+	</div>	
+		</html>
+				
+
+
+			
+
